@@ -1,1 +1,3 @@
-<div align="center">![gif of maverick from r6s](/mavgif.gif "maverick r6s")</div>
+<p align="center">
+  <img src="/mavgif.gif" alt="Maverick R6S">
+</p>
